@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة تحكم الميزان القانوني</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{font-family:'Tajawal',sans-serif;}
+.gradient-primary{background:linear-gradient(135deg,#1e3a5f,#2d6a9f)}
+.gradient-gold{background:linear-gradient(135deg,#b8860b,#ffd700)}
+.gradient-green{background:linear-gradient(135deg,#1b5e20,#4caf50)}
+.gradient-red{background:linear-gradient(135deg,#b71c1c,#ef5350)}
+.gradient-purple{background:linear-gradient(135deg,#4a148c,#9c27b0)}
+.gradient-blue{background:linear-gradient(135deg,#0d47a1,#42a5f5)}
+.gradient-orange{background:linear-gradient(135deg,#e65100,#ff9800)}
+.gradient-teal{background:linear-gradient(135deg,#004d40,#26a69a)}
+.card{transition:all .3s;border-radius:16px}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -15px rgba(0,0,0,.2)}
+.stat-value{font-size:2.5rem;font-weight:900;line-height:1}
+.stat-label{font-size:.85rem;opacity:.85;margin-top:2px}
+.badge{display:inline-flex;align-items:center;padding:2px 10px;border-radius:20px;font-size:.75rem;font-weight:500}
+.table-card th{font-weight:700;color:#1e3a5f;font-size:.85rem;text-transform:uppercase;letter-spacing:.5px;padding-bottom:12px}
+.table-card td{padding:10px 0;border-bottom:1px solid #f1f5f9;font-size:.9rem}
+.table-card tr:last-child td{border-bottom:none}
+</style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+<!-- الشريط العلوي -->
+<div class="gradient-primary text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div>
+      <h1 class="text-2xl font-bold tracking-wide">⚖️ الميزان القانوني</h1>
+      <p class="text-blue-200 text-sm mt-1">لوحة تحكم المشرف العام — نظرة شاملة على المنصة</p>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="/admin/" class="px-4 py-2 bg-white/20 rounded-xl hover:bg-white/30 transition text-sm font-medium">🔧 إدارة Django</a>
+      <a href="/" class="px-4 py-2 bg-white/20 rounded-xl hover:bg-white/30 transition text-sm font-medium">🏠 الرئيسية</a>
+    </div>
+  </div>
+</div>
+
+<div class="max-w-7xl mx-auto p-6">
+
+  <!-- بطاقات الإحصائيات -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+    <div class="card gradient-primary text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ total_firms }}</div><div class="stat-label">المكاتب</div></div>
+        <span class="text-3xl opacity-50">🏛️</span>
+      </div>
+      <div class="mt-2"><span class="badge bg-white/20 text-white">{{ active_firms }} نشط</span></div>
+    </div>
+    <div class="card gradient-gold text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ total_users }}</div><div class="stat-label">المستخدمين</div></div>
+        <span class="text-3xl opacity-50">👥</span>
+      </div>
+    </div>
+    <div class="card gradient-green text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ total_cases }}</div><div class="stat-label">القضايا</div></div>
+        <span class="text-3xl opacity-50">📂</span>
+      </div>
+      <div class="mt-2"><span class="badge bg-white/20 text-white">{{ open_cases }} مفتوحة</span></div>
+    </div>
+    <div class="card gradient-red text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ total_clients }}</div><div class="stat-label">الموكلين</div></div>
+        <span class="text-3xl opacity-50">👤</span>
+      </div>
+    </div>
+    <div class="card gradient-purple text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ total_tasks }}</div><div class="stat-label">المهام</div></div>
+        <span class="text-3xl opacity-50">📋</span>
+      </div>
+      {% if overdue_tasks %}<div class="mt-2"><span class="badge bg-red-400/30 text-red-200">{{ overdue_tasks }} متأخرة ⚠️</span></div>{% endif %}
+    </div>
+    <div class="card gradient-blue text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ monthly_revenue|floatformat:0 }}</div><div class="stat-label">ريال (آخر 30 يوم)</div></div>
+        <span class="text-3xl opacity-50">💰</span>
+      </div>
+    </div>
+    <div class="card gradient-teal text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ total_revenue|floatformat:0 }}</div><div class="stat-label">إجمالي الإيرادات</div></div>
+        <span class="text-3xl opacity-50">📊</span>
+      </div>
+    </div>
+    <div class="card gradient-orange text-white p-5 shadow-lg">
+      <div class="flex items-start justify-between">
+        <div><div class="stat-value">{{ pending_payments }}</div><div class="stat-label">مدفوعات معلقة</div></div>
+        <span class="text-3xl opacity-50">⏳</span>
+      </div>
+      {% if pending_payments %}<div class="mt-2"><span class="badge bg-red-400/30 text-red-200">بحاجة مراجعة</span></div>{% endif %}
+    </div>
+  </div>
+
+  <!-- الصف الرئيسي: الخطط + الاشتراكات -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+    <!-- الخطط النشطة -->
+    <div class="card bg-white p-6 shadow-md">
+      <div class="flex items-center justify-between mb-5">
+        <h2 class="text-lg font-bold text-gray-800">📦 الخطط النشطة</h2>
+        <a href="/admin/billing/plan/" class="text-sm text-blue-600 hover:underline">إدارة</a>
+      </div>
+      <div class="space-y-3">
+        {% for plan in plans %}
+        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-xl">
+          <div>
+            <div class="font-bold text-gray-800">{{ plan.name }}</div>
+            <div class="text-sm text-gray-500">{{ plan.get_duration_display }}</div>
+          </div>
+          <div class="text-left">
+            <div class="font-bold text-lg text-blue-700">{{ plan.price_yer }} <span class="text-sm font-normal text-gray-500">ريال</span></div>
+            <div class="text-sm text-gray-500">{{ plan.sub_count }} مشترك</div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- اشتراكات وشيكة الانتهاء -->
+    <div class="card bg-white p-6 shadow-md">
+      <div class="flex items-center justify-between mb-5">
+        <h2 class="text-lg font-bold text-gray-800">⏰ اشتراكات وشيكة الانتهاء</h2>
+      </div>
+      {% if expiring_subscriptions %}
+      <div class="space-y-3">
+        {% for sub in expiring_subscriptions %}
+        <div class="flex items-center justify-between p-3 bg-red-50 border border-red-100 rounded-xl">
+          <div>
+            <div class="font-bold text-gray-800">{{ sub.firm.name }}</div>
+            <div class="text-sm text-red-600">ينتهي {{ sub.end_date|date:"Y-m-d" }}</div>
+          </div>
+          <div class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-bold">{{ sub.days_remaining }} يوم</div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="text-center py-12 text-gray-400">
+        <div class="text-5xl mb-3">✅</div>
+        <p>لا توجد اشتراكات شارفت على الانتهاء</p>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- الصف السفلي: المكاتب + المدفوعات -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+    <!-- آخر المكاتب -->
+    <div class="card bg-white p-6 shadow-md">
+      <div class="flex items-center justify-between mb-5">
+        <h2 class="text-lg font-bold text-gray-800">🏛️ آخر المكاتب المسجلة</h2>
+        <a href="/admin/firms/firm/" class="text-sm text-blue-600 hover:underline">عرض الكل</a>
+      </div>
+      <table class="w-full text-right table-card">
+        <thead><tr><th>المكتب</th><th>تاريخ التسجيل</th><th></th></tr></thead>
+        <tbody>
+          {% for firm in recent_firms %}
+          <tr>
+            <td class="font-medium">{{ firm.name }}</td>
+            <td class="text-gray-500">{{ firm.created_at|date:"Y-m-d" }}</td>
+            <td>{% if firm.is_active %}<span class="badge bg-green-100 text-green-700">نشط</span>{% else %}<span class="badge bg-red-100 text-red-700">غير نشط</span>{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <!-- المدفوعات المعلقة -->
+    <div class="card bg-white p-6 shadow-md">
+      <div class="flex items-center justify-between mb-5">
+        <h2 class="text-lg font-bold text-gray-800">💳 المدفوعات المعلقة</h2>
+        <a href="/admin/billing/paymentcode/" class="text-sm text-blue-600 hover:underline">إدارة</a>
+      </div>
+      {% if pending_payments %}
+      <div class="text-center py-6">
+        <div class="text-6xl mb-3">⏳</div>
+        <div class="text-3xl font-bold text-orange-500">{{ pending_payments }}</div>
+        <p class="text-gray-500 mt-1">مدفوعات تنتظر التأكيد</p>
+      </div>
+      {% else %}
+      <div class="text-center py-12 text-gray-400">
+        <div class="text-5xl mb-3">📭</div>
+        <p>لا توجد مدفوعات معلقة</p>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- الفوتر -->
+  <div class="mt-10 text-center text-gray-400 text-sm border-t pt-6">
+    <p>⚖️ الميزان القانوني {{ now|date:"Y" }} — جميع الحقوق محفوظة</p>
+  </div>
+</div>
+</body>
+</html>

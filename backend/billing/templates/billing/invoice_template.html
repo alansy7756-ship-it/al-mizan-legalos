@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<style>
+@page {
+  size: A4;
+  margin: 1.5cm;
+}
+body {
+  font-family: 'DejaVu Sans', 'Arial', sans-serif;
+  font-size: 12px;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  background: #1a2940;
+  color: #fff;
+  padding: 20px 30px;
+  border-bottom: 4px solid #c8a43e;
+}
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #c8a43e;
+}
+.header .sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+.invoice-meta {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+}
+.invoice-meta .box {
+  font-size: 11px;
+}
+.invoice-meta .box strong {
+  color: #1a2940;
+  display: inline-block;
+  width: 70px;
+}
+.items {
+  padding: 15px 30px;
+}
+.items table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.items th {
+  background: #1a2940;
+  color: #c8a43e;
+  padding: 10px 8px;
+  text-align: center;
+  font-size: 12px;
+}
+.items td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: center;
+  font-size: 12px;
+}
+.items tr:nth-child(even) td {
+  background: #f8f9fa;
+}
+.total-section {
+  padding: 15px 30px;
+  text-align: left;
+}
+.total-section table {
+  margin-left: auto;
+  width: 300px;
+}
+.total-section td {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+.total-section .grand-total {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1a2940;
+  border-top: 2px solid #c8a43e;
+}
+.qr-placeholder {
+  padding: 15px 30px;
+  text-align: center;
+}
+.qr-placeholder .qr-box {
+  display: inline-block;
+  border: 2px dashed #c8a43e;
+  padding: 10px 20px;
+  color: #1a2940;
+  font-size: 11px;
+}
+.footer {
+  background: #1a2940;
+  color: #c8a43e;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.firm-info {
+  padding: 10px 30px;
+  font-size: 11px;
+  color: #666;
+  border-bottom: 1px solid #e0e0e0;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>فاتورة رسمية</h1>
+  <div class="sub">{{ firm_name }}</div>
+</div>
+
+<div class="invoice-meta">
+  <div class="box">
+    <strong>رقم الفاتورة:</strong> {{ invoice_number }}<br>
+    <strong>التاريخ:</strong> {{ date }}
+  </div>
+  <div class="box" style="text-align:left;">
+    <strong>الحالة:</strong> {{ status_display }}
+  </div>
+</div>
+
+<div class="firm-info">
+  <strong>المكتب:</strong> {{ firm_name }} &nbsp;|&nbsp;
+  <strong>الهاتف:</strong> {{ firm_phone }} &nbsp;|&nbsp;
+  <strong>البريد:</strong> {{ firm_email }}
+</div>
+
+<div class="items">
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>البيان</th>
+        <th>المبلغ (ريال يمني)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in items %}
+      <tr>
+        <td>{{ forloop.counter }}</td>
+        <td>{{ item.description }}</td>
+        <td>{{ item.amount|floatformat:0 }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="total-section">
+  <table>
+    <tr>
+      <td>المجموع</td>
+      <td>{{ subtotal|floatformat:0 }} ريال</td>
+    </tr>
+    <tr>
+      <td>الضريبة (0%)</td>
+      <td>0 ريال</td>
+    </tr>
+    <tr class="grand-total">
+      <td>الإجمالي</td>
+      <td>{{ total|floatformat:0 }} ريال</td>
+    </tr>
+  </table>
+</div>
+
+<div class="qr-placeholder">
+  <div class="qr-box">
+    رمز QR للدفع الإلكتروني<br>
+    <small>(قريباً)</small>
+  </div>
+</div>
+
+<div class="footer">
+  شكراً لتعاملكم معنا
+</div>
+
+</body>
+</html>

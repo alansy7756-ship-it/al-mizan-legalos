@@ -1,0 +1,6 @@
+// Workaround for JDK 25 not being supported by Kotlin 2.1.0
+def currentJavaVersion = System.getProperty("java.version")
+if (currentJavaVersion != null && currentJavaVersion.startsWith("25.")) {
+    System.setProperty("java.version", "21.0.0")
+    logger.lifecycle "Overrode java.version from $currentJavaVersion to 21.0.0 for Kotlin compatibility"
+}

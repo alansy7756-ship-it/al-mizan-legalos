@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الميزان القانوني | المنصة القانونية اليمنية المتكاملة</title>
+  <meta name="description" content="منصة قانونية يمنية متكاملة لإدارة المكاتب القانونية - إدارة القضايا، العملاء، الفواتير، والمهام مع مساعد قانوني ذكي بتقنية الذكاء الاصطناعي">
+  <meta name="keywords" content="ميزان, قانون, يمن, منصة قانونية, إدارة مكاتب المحاماة, برنامج محاماة, محامي, يمني, قضايا, نظام قانوني, الميزان القانوني">
+  <meta name="author" content="الميزان القانوني">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="Arabic">
+  <meta name="revisit-after" content="7 days">
+  <link rel="canonical" href="https://almeezaan.com">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="الميزان القانوني | المنصة القانونية اليمنية المتكاملة">
+  <meta property="og:description" content="منصة قانونية يمنية متكاملة لإدارة المكاتب القانونية - إدارة القضايا، العملاء، الفواتير، والمهام مع مساعد قانوني ذكي">
+  <meta property="og:url" content="https://almeezaan.com">
+  <meta property="og:image" content="https://almeezaan.com/og-image.jpg">
+  <meta property="og:site_name" content="الميزان القانوني">
+  <meta property="og:locale" content="ar_YE">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="الميزان القانوني | المنصة القانونية اليمنية المتكاملة">
+  <meta name="twitter:description" content="منصة قانونية يمنية متكاملة لإدارة المكاتب القانونية - إدارة القضايا، العملاء، الفواتير، والمهام مع مساعد قانوني ذكي">
+  <meta name="twitter:image" content="https://almeezaan.com/og-image.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231B2A4A'/%3E%3Ctext x='50' y='68' font-size='50' text-anchor='middle' fill='%23C5A55A' font-family='sans-serif'%3E⚖%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "الميزان القانوني - Al-Meezan Al-Qanuni",
+    "operatingSystem": "Android, iOS, Windows, macOS, Web",
+    "applicationCategory": "LegalApplication",
+    "description": "منصة قانونية يمنية متكاملة لإدارة المكاتب القانونية وإدارة القضايا والعملاء والفواتير مع مساعد قانوني ذكي",
+    "url": "https://almeezaan.com",
+    "sameAs": [
+      "https://twitter.com/almeezaan",
+      "https://linkedin.com/company/almeezaan"
+    ],
+    "author": {
+      "@type": "Organization",
+      "name": "الميزان القانوني"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "YER"
+    },
+    "screenshot": "https://almeezaan.com/screenshot.jpg",
+    "softwareVersion": "1.0.0",
+    "releaseNotes": "https://almeezaan.com/releases",
+    "datePublished": "2026-01-01",
+    "inLanguage": ["ar", "en"],
+    "availableOnDevice": "Android, iOS, Desktop, Web"
+  }
+  </script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <style>
+    :root {
+      --gold: #C5A55A;
+      --gold-light: #D4B96A;
+      --gold-dark: #A8883E;
+      --navy: #1B2A4A;
+      --navy-light: #2A3D6B;
+      --navy-dark: #0F1A30;
+      --white: #FFFFFF;
+      --off-white: #F8F7F4;
+      --gray-100: #F3F2EF;
+      --gray-200: #E8E7E3;
+      --gray-300: #D1D0CC;
+      --gray-400: #9A9994;
+      --gray-500: #6B6A66;
+      --gray-600: #4A4946;
+      --font-heading: 'Cairo', 'Noto Kufi Arabic', sans-serif;
+      --font-body: 'Tajawal', 'Noto Kufi Arabic', sans-serif;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --shadow-sm: 0 1px 3px rgba(27,42,74,0.08);
+      --shadow-md: 0 4px 16px rgba(27,42,74,0.12);
+      --shadow-lg: 0 12px 40px rgba(27,42,74,0.16);
+      --shadow-xl: 0 24px 60px rgba(27,42,74,0.2);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --max-width: 1200px;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body {
+      font-family: var(--font-body);
+      background: var(--white);
+      color: var(--gray-600);
+      line-height: 1.8;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); color: var(--navy); font-weight: 700; line-height: 1.3; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    ul { list-style: none; }
+    .container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+    .section-title { font-size: clamp(28px, 4vw, 44px); text-align: center; margin-bottom: 12px; }
+    .section-subtitle { font-size: clamp(15px, 1.6vw, 18px); color: var(--gray-500); text-align: center; max-width: 640px; margin: 0 auto 48px; }
+    .gold-text { color: var(--gold); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px;
+      border-radius: 50px; font-family: var(--font-heading); font-weight: 700;
+      font-size: 16px; border: none; cursor: pointer; transition: var(--transition);
+      position: relative; overflow: hidden;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--white); box-shadow: 0 4px 20px rgba(197,165,90,0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(197,165,90,0.45); }
+    .btn-outline {
+      background: transparent; color: var(--gold); border: 2px solid var(--gold);
+    }
+    .btn-outline:hover { background: var(--gold); color: var(--white); }
+    .btn-outline-light {
+      background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.3);
+    }
+    .btn-outline-light:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* Header */
+    .header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(27,42,74,0.95); backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(197,165,90,0.1);
+      transition: var(--transition);
+    }
+    .header.scrolled { background: rgba(27,42,74,0.98); box-shadow: var(--shadow-lg); }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0; max-width: var(--max-width); margin: 0 auto; padding: 14px 24px;
+    }
+    .logo { display: flex; align-items: center; gap: 10px; }
+    .logo-icon {
+      width: 42px; height: 42px; background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      font-size: 22px; box-shadow: 0 2px 12px rgba(197,165,90,0.3);
+    }
+    .logo-text {
+      font-family: var(--font-heading); font-weight: 800; font-size: 20px;
+      color: var(--white); letter-spacing: 0.5px;
+    }
+    .logo-text span { color: var(--gold); }
+    .nav { display: flex; align-items: center; gap: 28px; }
+    .nav a {
+      color: rgba(255,255,255,0.75); font-size: 14px; font-weight: 500;
+      transition: var(--transition); position: relative;
+    }
+    .nav a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+      height: 2px; background: var(--gold); transform: scaleX(0);
+      transition: var(--transition);
+    }
+    .nav a:hover { color: var(--gold); }
+    .nav a:hover::after { transform: scaleX(1); }
+    .nav .btn { padding: 10px 24px; font-size: 14px; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span {
+      width: 26px; height: 2.5px; background: var(--white); border-radius: 2px;
+      transition: var(--transition);
+    }
+    .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.active span:nth-child(2) { opacity: 0; transform: translateX(-8px); }
+    .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh; display: flex; align-items: center;
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 50%, var(--navy-light) 100%);
+      position: relative; overflow: hidden; padding: 120px 0 80px;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(circle at 20% 50%, rgba(197,165,90,0.06) 0%, transparent 60%),
+                  radial-gradient(circle at 80% 30%, rgba(197,165,90,0.04) 0%, transparent 50%);
+    }
+    .hero-particles { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    .particle {
+      position: absolute; width: 4px; height: 4px; background: var(--gold);
+      border-radius: 50%; opacity: 0.15;
+      animation: floatParticle 20s infinite linear;
+    }
+    @keyframes floatParticle {
+      0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.15; }
+      90% { opacity: 0.15; }
+      100% { transform: translateY(-10vh) rotate(720deg); opacity: 0; }
+    }
+    .hero-content { position: relative; z-index: 2; text-align: center; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(197,165,90,0.12); border: 1px solid rgba(197,165,90,0.2);
+      color: var(--gold); padding: 8px 20px; border-radius: 50px;
+      font-size: 13px; font-weight: 600; margin-bottom: 24px;
+      animation: fadeInUp 0.8s ease;
+    }
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 72px); font-weight: 900; color: var(--white);
+      margin-bottom: 8px; animation: fadeInUp 0.8s ease 0.1s both;
+    }
+    .hero h1 .gold-text { display: block; }
+    .hero-subtitle {
+      font-size: clamp(16px, 2vw, 22px); color: rgba(255,255,255,0.7);
+      max-width: 680px; margin: 16px auto 32px; font-weight: 300;
+      animation: fadeInUp 0.8s ease 0.2s both;
+    }
+    .hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; animation: fadeInUp 0.8s ease 0.3s both; }
+    .hero-scroll {
+      position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      color: rgba(255,255,255,0.3); font-size: 12px; animation: fadeInUp 0.8s ease 0.6s both;
+    }
+    .scroll-arrow { width: 24px; height: 24px; border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(45deg); animation: bounceArrow 2s infinite; }
+    @keyframes bounceArrow { 0%, 100% { transform: rotate(45deg) translateY(0); } 50% { transform: rotate(45deg) translateY(8px); } }
+
+    /* Stats */
+    .stats {
+      padding: 60px 0; background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .stat-item { text-align: center; padding: 20px; }
+    .stat-number {
+      font-family: var(--font-heading); font-size: clamp(36px, 4vw, 52px);
+      font-weight: 900; color: var(--navy); line-height: 1.1;
+    }
+    .stat-number .gold-text { display: inline; }
+    .stat-label { color: var(--gray-500); font-size: 15px; margin-top: 8px; font-weight: 500; }
+    .stat-icon { font-size: 28px; margin-bottom: 8px; display: block; }
+
+    /* Features */
+    .features { padding: 100px 0; background: var(--off-white); }
+    .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .feature-card {
+      background: var(--white); border-radius: var(--radius-md); padding: 36px 28px;
+      box-shadow: var(--shadow-sm); transition: var(--transition);
+      border: 1px solid var(--gray-200); position: relative; overflow: hidden;
+    }
+    .feature-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-dark));
+      transform: scaleX(0); transform-origin: right; transition: var(--transition);
+    }
+    .feature-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .feature-card:hover::before { transform: scaleX(1); }
+    .feature-icon {
+      width: 60px; height: 60px; background: linear-gradient(135deg, rgba(197,165,90,0.1), rgba(197,165,90,0.05));
+      border-radius: 16px; display: flex; align-items: center; justify-content: center;
+      font-size: 28px; margin-bottom: 20px;
+    }
+    .feature-card h3 { font-size: 20px; margin-bottom: 10px; }
+    .feature-card p { color: var(--gray-500); font-size: 15px; line-height: 1.7; }
+
+    /* How It Works */
+    .how-it-works { padding: 100px 0; background: var(--white); }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; position: relative; }
+    .steps::before {
+      content: ''; position: absolute; top: 40px; left: 10%; right: 10%;
+      height: 2px; background: linear-gradient(90deg, var(--gold), rgba(197,165,90,0.2));
+      z-index: 0;
+    }
+    .step { text-align: center; position: relative; z-index: 1; }
+    .step-number {
+      width: 80px; height: 80px; margin: 0 auto 20px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-heading); font-size: 28px; font-weight: 800;
+      color: var(--gold); border: 3px solid rgba(197,165,90,0.2);
+      position: relative;
+    }
+    .step-number::after {
+      content: ''; position: absolute; inset: -4px; border-radius: 50%;
+      border: 2px solid rgba(197,165,90,0.1);
+    }
+    .step h3 { font-size: 20px; margin-bottom: 8px; }
+    .step p { color: var(--gray-500); font-size: 14px; }
+
+    /* For Whom */
+    .for-whom { padding: 100px 0; background: var(--off-white); }
+    .audience-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .audience-card {
+      background: var(--white); border-radius: var(--radius-md); padding: 32px 24px;
+      text-align: center; box-shadow: var(--shadow-sm); border: 1px solid var(--gray-200);
+      transition: var(--transition);
+    }
+    .audience-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+    .audience-icon {
+      width: 72px; height: 72px; margin: 0 auto 16px;
+      background: linear-gradient(135deg, rgba(197,165,90,0.12), rgba(197,165,90,0.05));
+      border-radius: 20px; display: flex; align-items: center; justify-content: center;
+      font-size: 32px;
+    }
+    .audience-card h3 { font-size: 18px; margin-bottom: 8px; }
+    .audience-card p { color: var(--gray-500); font-size: 14px; }
+    .audience-role {
+      display: inline-block; background: rgba(197,165,90,0.1);
+      color: var(--gold-dark); padding: 4px 14px; border-radius: 50px;
+      font-size: 12px; font-weight: 700; margin-top: 12px;
+    }
+
+    /* Tech Stack */
+    .tech-stack { padding: 80px 0; background: var(--navy); }
+    .tech-stack .section-title { color: var(--white); }
+    .tech-stack .section-subtitle { color: rgba(255,255,255,0.5); }
+    .tech-grid { display: flex; justify-content: center; flex-wrap: wrap; gap: 32px; }
+    .tech-item {
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      padding: 20px 28px; background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius-md);
+      transition: var(--transition); min-width: 100px;
+    }
+    .tech-item:hover { background: rgba(255,255,255,0.08); border-color: rgba(197,165,90,0.3); transform: translateY(-3px); }
+    .tech-icon { font-size: 36px; }
+    .tech-name { color: rgba(255,255,255,0.6); font-size: 13px; font-weight: 500; }
+
+    /* CTA */
+    .cta {
+      padding: 100px 0;
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+      position: relative; overflow: hidden;
+    }
+    .cta::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(197,165,90,0.06) 0%, transparent 60%);
+    }
+    .cta-content { position: relative; z-index: 1; text-align: center; }
+    .cta h2 { color: var(--white); font-size: clamp(28px, 3.5vw, 44px); margin-bottom: 12px; }
+    .cta p { color: rgba(255,255,255,0.6); font-size: 18px; margin-bottom: 36px; max-width: 560px; margin-left: auto; margin-right: auto; }
+    .cta .btn-primary { font-size: 18px; padding: 18px 44px; }
+    .cta-note { color: rgba(255,255,255,0.3); font-size: 13px; margin-top: 16px; }
+
+    /* Footer */
+    .footer {
+      background: var(--navy-dark); padding: 60px 0 0;
+      border-top: 1px solid rgba(197,165,90,0.08);
+    }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
+    .footer-brand .logo-text { font-size: 24px; }
+    .footer-desc { color: rgba(255,255,255,0.45); font-size: 14px; margin-top: 16px; max-width: 320px; }
+    .footer-social { display: flex; gap: 12px; margin-top: 20px; }
+    .footer-social a {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: rgba(255,255,255,0.06); display: flex; align-items: center;
+      justify-content: center; color: rgba(255,255,255,0.4);
+      transition: var(--transition); font-size: 18px;
+    }
+    .footer-social a:hover { background: var(--gold); color: var(--navy); }
+    .footer-col h4 { color: var(--white); font-size: 16px; margin-bottom: 20px; }
+    .footer-col a {
+      display: block; color: rgba(255,255,255,0.4); font-size: 14px;
+      padding: 6px 0; transition: var(--transition);
+    }
+    .footer-col a:hover { color: var(--gold); padding-right: 4px; }
+    .footer-bottom {
+      margin-top: 48px; padding: 20px 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px;
+    }
+    .footer-bottom p { color: rgba(255,255,255,0.3); font-size: 13px; }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal { opacity: 0; transform: translateY(40px); transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Mobile Nav */
+    @media (max-width: 1024px) {
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .audience-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+      .steps::before { display: none; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav { display: none; position: fixed; top: 70px; left: 0; right: 0;
+        background: rgba(27,42,74,0.98); backdrop-filter: blur(20px);
+        flex-direction: column; padding: 24px; gap: 16px;
+        border-bottom: 1px solid rgba(197,165,90,0.1);
+      }
+      .nav.open { display: flex; }
+      .hamburger { display: flex; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .features-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; gap: 32px; }
+      .hero-actions { flex-direction: column; align-items: center; }
+      .hero h1 { font-size: 32px; }
+      .cta .btn-primary { width: 100%; justify-content: center; }
+    }
+    @media (max-width: 550px) {
+      .audience-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .section-title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">⚖</div>
+        <span class="logo-text">الميزان <span>القانوني</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#features">المميزات</a>
+        <a href="#how-it-works">كيف يعمل</a>
+        <a href="#for-whom">الفئات</a>
+        <a href="#tech">التقنيات</a>
+        <a href="#cta" class="btn btn-primary">ابدأ الآن</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-particles">
+      <div class="particle" style="left:10%;animation-delay:0s;animation-duration:22s;"></div>
+      <div class="particle" style="left:25%;animation-delay:3s;animation-duration:18s;"></div>
+      <div class="particle" style="left:45%;animation-delay:6s;animation-duration:25s;"></div>
+      <div class="particle" style="left:65%;animation-delay:2s;animation-duration:20s;"></div>
+      <div class="particle" style="left:80%;animation-delay:8s;animation-duration:23s;"></div>
+      <div class="particle" style="left:15%;animation-delay:5s;animation-duration:19s;"></div>
+      <div class="particle" style="left:55%;animation-delay:10s;animation-duration:21s;"></div>
+      <div class="particle" style="left:90%;animation-delay:1s;animation-duration:26s;"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">✦ المنصة القانونية اليمنية الأولى</div>
+      <h1>نظام <span class="gold-text">الميزان القانوني</span></h1>
+      <p class="hero-subtitle">المنصة القانونية اليمنية المتكاملة لإدارة المكاتب القانونية — من إدارة القضايا والعملاء إلى الفواتير والمهام مع مساعد ذكي بتقنية الذكاء الاصطناعي</p>
+      <div class="hero-actions">
+        <a href="#cta" class="btn btn-primary">🚀 جرب المنصة مجاناً</a>
+        <a href="#features" class="btn btn-outline-light">اكتشف المميزات</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>اسحب للأسفل</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-icon">👥</span>
+          <div class="stat-number"><span class="counter" data-target="5">0</span></div>
+          <div class="stat-label">أدوار مستخدمين</div>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-icon">⚡</span>
+          <div class="stat-number"><span class="counter" data-target="15">0</span><span class="gold-text">+</span></div>
+          <div class="stat-label">ميزة متكاملة</div>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-icon">📱</span>
+          <div class="stat-number"><span class="counter" data-target="4">0</span></div>
+          <div class="stat-label">منصات تشغيل</div>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-icon">🔒</span>
+          <div class="stat-number"><span class="counter" data-target="100">0</span><span class="gold-text">%</span></div>
+          <div class="stat-label">حماية وأمان</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title reveal">مميزات <span class="gold-text">الميزان القانوني</span></h2>
+      <p class="section-subtitle reveal">أدوات متكاملة صممت خصيصاً لتناسب احتياجات المكاتب القانونية في اليمن</p>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon">📜</div>
+          <h3>التشريعات اليمنية</h3>
+          <p>تصفح القوانين واللوائح اليمنية مع محرك بحث متقدم وفهرسة ذكية للوصول السريع إلى أي نص قانوني.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">⚖️</div>
+          <h3>إدارة القضايا</h3>
+          <p>إدارة كاملة لدورة حياة القضية مع جدولة جلسات المحكمة، مواعيد نهائية، ومخطط زمني تفاعلي.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">👥</div>
+          <h3>إدارة العملاء</h3>
+          <p>نظام متكامل لإدارة بيانات العملاء، سجل التواصل، والمستندات المرتبطة بكل ملف.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">✅</div>
+          <h3>لوحة المهام</h3>
+          <p>لوحة كانبان تفاعلية مع السحب والإفلات لإدارة المهام وتتبع التقدم ومتابعة الفريق.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">💰</div>
+          <h3>إدارة الفواتير</h3>
+          <p>إصدار وإدارة الفواتير، تتبع المدفوعات، وإشعارات التحصيل الآلية للتدفقات المالية.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">🤖</div>
+          <h3>المساعد القانوني الذكي</h3>
+          <p>مساعد ذكي بتقنية GPT للإجابة على الاستفسارات القانونية، تحليل النصوص، وصياغة المستندات.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title reveal">كيف <span class="gold-text">يعمل</span></h2>
+      <p class="section-subtitle reveal">انطلق في دقائق — ثلاث خطوات بسيطة لبدء إدارة مكتبك القانوني</p>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-number">١</div>
+          <h3>إنشاء الحساب</h3>
+          <p>سجّل في المنصة واختر دورك (محامٍ، متدرّب، عميل) وأنشئ ملف مكتبك القانوني</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">٢</div>
+          <h3>إعداد الفريق</h3>
+          <p>قم بدعوة فريق عملك، حدد الصلاحيات، ووزّع الأدوار بين المحامين والمتدرّبين</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">٣</div>
+          <h3>إطلاق العمل</h3>
+          <p>أضف قضاياك، سجّل عملاءك، أنشئ المهام، وابدأ بإدارة مكتبك بكفاءة عالية</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">٤</div>
+          <h3>النمو والتوسع</h3>
+          <p>استفد من التقارير والتحليلات والمساعد الذكي لتطوير أداء مكتبك القانوني</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- For Whom -->
+  <section class="for-whom" id="for-whom">
+    <div class="container">
+      <h2 class="section-title reveal">لمن <span class="gold-text">نقدم الخدمة</span></h2>
+      <p class="section-subtitle reveal">منصة مصممة لتناسب جميع أطراف العمل القانوني في اليمن</p>
+      <div class="audience-grid">
+        <div class="audience-card reveal">
+          <div class="audience-icon">👨‍⚖️</div>
+          <h3>محامٍ رئيسي</h3>
+          <p>إدارة كاملة للمكتب والقضايا والفريق مع صلاحيات شاملة وتقارير أداء</p>
+          <span class="audience-role">Lead Lawyer</span>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-icon">📚</div>
+          <h3>متدرّب قانوني</h3>
+          <p>متابعة المهام، حضور الجلسات، والتعلم من القضايا الحقيقية تحت إشراف المحامي</p>
+          <span class="audience-role">Trainee</span>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-icon">🤝</div>
+          <h3>عميل</h3>
+          <p>متابعة قضاياك، التواصل مع محاميك، وتحميل المستندات في أي وقت</p>
+          <span class="audience-role">Client</span>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-icon">🛠️</div>
+          <h3>مهندس تقني</h3>
+          <p>دعم فني وإدارة النظام وضبط الإعدادات التقنية للمنصة</p>
+          <span class="audience-role">Engineer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section class="tech-stack" id="tech">
+    <div class="container">
+      <h2 class="section-title reveal">التقنيات <span class="gold-text">المستخدمة</span></h2>
+      <p class="section-subtitle reveal">مبني على أحدث التقنيات لضمان الأداء والسرعة والأمان</p>
+      <div class="tech-grid reveal">
+        <div class="tech-item"><span class="tech-icon">🦋</span><span class="tech-name">Flutter</span></div>
+        <div class="tech-item"><span class="tech-icon">🎯</span><span class="tech-name">Dart</span></div>
+        <div class="tech-item"><span class="tech-icon">🌐</span><span class="tech-name">Django REST</span></div>
+        <div class="tech-item"><span class="tech-icon">🔌</span><span class="tech-name">WebSocket</span></div>
+        <div class="tech-item"><span class="tech-icon">🔐</span><span class="tech-name">JWT Auth</span></div>
+        <div class="tech-item"><span class="tech-icon">🤖</span><span class="tech-name">OpenAI GPT</span></div>
+        <div class="tech-item"><span class="tech-icon">📱</span><span class="tech-name">Cross-Platform</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing" style="padding:100px 0;background:var(--bg);">
+    <div class="container">
+      <h2 class="section-title reveal">باقات <span class="gold-text">الاشتراك</span></h2>
+      <p class="section-subtitle reveal">اختر الباقة المناسبة لمكتبك القانوني — جميع الباقات تشمل النسخة الكاملة</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;margin-top:50px;">
+        <div class="reveal" style="background:var(--white);border-radius:20px;padding:40px 30px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,0.06);border:2px solid transparent;transition:0.3s;">
+          <h3 style="font-size:22px;margin-bottom:10px;">الباقة الشهرية</h3>
+          <div style="font-size:48px;font-weight:800;color:var(--gold);margin:20px 0;">
+            3,000 <small style="font-size:18px;font-weight:400;color:#888;">ريال</small>
+          </div>
+          <p style="color:#666;margin-bottom:25px;">مناسبة للمكاتب الصغيرة</p>
+          <ul style="list-style:none;padding:0;margin:0 0 30px;text-align:right;">
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 5 مستخدمين</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 50 موكلاً</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 100 قضية</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 500 MB تخزين</li>
+            <li style="padding:8px 0;">✓ دعم فني</li>
+          </ul>
+          <a href="#cta" style="display:inline-block;padding:14px 40px;background:var(--gold);color:var(--navy);border-radius:50px;font-weight:700;text-decoration:none;">ابدأ الآن</a>
+        </div>
+        <div class="reveal" style="background:var(--white);border-radius:20px;padding:40px 30px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,0.06);border:2px solid var(--gold);transform:scale(1.05);position:relative;">
+          <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--navy);padding:6px 25px;border-radius:20px;font-size:14px;font-weight:700;">الأكثر اختياراً</div>
+          <h3 style="font-size:22px;margin-bottom:10px;">الباقة السنوية</h3>
+          <div style="font-size:48px;font-weight:800;color:var(--gold);margin:20px 0;">
+            20,000 <small style="font-size:18px;font-weight:400;color:#888;">ريال</small>
+          </div>
+          <p style="color:#666;margin-bottom:25px;">توفير 33% مقارنة بالشهرية</p>
+          <ul style="list-style:none;padding:0;margin:0 0 30px;text-align:right;">
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 15 مستخدم</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 200 موكل</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 500 قضية</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 2 GB تخزين</li>
+            <li style="padding:8px 0;">✓ دعم فني + تدريب</li>
+          </ul>
+          <a href="#cta" style="display:inline-block;padding:14px 40px;background:var(--gold);color:var(--navy);border-radius:50px;font-weight:700;text-decoration:none;">ابدأ الآن</a>
+        </div>
+        <div class="reveal" style="background:var(--white);border-radius:20px;padding:40px 30px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,0.06);border:2px solid transparent;">
+          <h3 style="font-size:22px;margin-bottom:10px;">باقة 5 سنوات</h3>
+          <div style="font-size:48px;font-weight:800;color:var(--gold);margin:20px 0;">
+            100,000 <small style="font-size:18px;font-weight:400;color:#888;">ريال</small>
+          </div>
+          <p style="color:#666;margin-bottom:25px;">أقل من 1,667 ريال شهرياً</p>
+          <ul style="list-style:none;padding:0;margin:0 0 30px;text-align:right;">
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 50 مستخدم</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 1,000 موكل</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 5,000 قضية</li>
+            <li style="padding:8px 0;border-bottom:1px solid #eee;">✓ 10 GB تخزين</li>
+            <li style="padding:8px 0;">✓ دعم + تدريب + استضافة</li>
+          </ul>
+          <a href="#cta" style="display:inline-block;padding:14px 40px;background:var(--gold);color:var(--navy);border-radius:50px;font-weight:700;text-decoration:none;">ابدأ الآن</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="reveal">استعد لتطوير <span class="gold-text">مكتبك القانوني</span></h2>
+        <p class="reveal">انضم إلى نخبة المكاتب القانونية في اليمن. المنصة متوفرة على جميع الأجهزة — جربها مجاناً اليوم.</p>
+        <a href="#" class="btn btn-primary reveal">🚀 تحميل المنصة مجاناً</a>
+        <p class="cta-note reveal">متوفرة على Android · iOS · Windows · Web</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" style="margin-bottom:0">
+            <div class="logo-icon">⚖</div>
+            <span class="logo-text">الميزان <span>القانوني</span></span>
+          </a>
+          <p class="footer-desc">المنصة القانونية اليمنية المتكاملة — إدارة ذكية للمكاتب القانونية بتقنيات حديثة ومساعد ذكي يعمل بالذكاء الاصطناعي.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Telegram">✈</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>المنصة</h4>
+          <a href="#features">المميزات</a>
+          <a href="#how-it-works">كيف يعمل</a>
+          <a href="#for-whom">الفئات المستهدفة</a>
+          <a href="#tech">التقنيات</a>
+        </div>
+        <div class="footer-col">
+          <h4>الدعم</h4>
+          <a href="#">الأسئلة الشائعة</a>
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">شروط الاستخدام</a>
+          <a href="#">اتصل بنا</a>
+        </div>
+        <div class="footer-col">
+          <h4>التواصل</h4>
+          <a href="#">info@almeezaan.com</a>
+          <a href="#">+967 XXX XXX XXX</a>
+          <a href="#">صنعاء، اليمن</a>
+          <a href="#">@almeezaan</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 الميزان القانوني — جميع الحقوق محفوظة</p>
+        <p>مبني بـ ❤️ من فريق الميزان</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      /* Mobile Menu */
+      var hamburger = document.getElementById('hamburger');
+      var nav = document.getElementById('nav');
+      if (hamburger && nav) {
+        hamburger.addEventListener('click', function() {
+          hamburger.classList.toggle('active');
+          nav.classList.toggle('open');
+        });
+        var navLinks = nav.querySelectorAll('a');
+        for (var i = 0; i < navLinks.length; i++) {
+          navLinks[i].addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            nav.classList.remove('open');
+          });
+        }
+      }
+
+      /* Header scroll effect */
+      var header = document.getElementById('header');
+      if (header) {
+        window.addEventListener('scroll', function() {
+          header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+      }
+
+      /* Stats Counter Animation */
+      function animateCounters() {
+        var counters = document.querySelectorAll('.counter');
+        counters.forEach(function(counter) {
+          var target = parseInt(counter.getAttribute('data-target'), 10);
+          if (target === 0) { counter.textContent = '0'; return; }
+          var current = 0;
+          var step = Math.max(1, Math.ceil(target / 60));
+          var interval = setInterval(function() {
+            current += step;
+            if (current >= target) {
+              counter.textContent = target;
+              clearInterval(interval);
+            } else {
+              counter.textContent = current;
+            }
+          }, 25);
+        });
+      }
+
+      /* Scroll Reveal with Intersection Observer */
+      var revealElements = document.querySelectorAll('.reveal');
+      var counterAnimated = false;
+
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+
+            /* Trigger counters when stats section becomes visible */
+            if (!counterAnimated && entry.target.closest('.stats')) {
+              counterAnimated = true;
+              animateCounters();
+            }
+          }
+        });
+      }, { threshold: 0.15 });
+
+      revealElements.forEach(function(el) { observer.observe(el); });
+
+      /* Fallback: if counters never get triggered via observer, try once on load */
+      setTimeout(function() {
+        if (!counterAnimated) {
+          var statsSection = document.querySelector('.stats');
+          if (statsSection) {
+            var rect = statsSection.getBoundingClientRect();
+            if (rect.top < window.innerHeight) {
+              counterAnimated = true;
+              animateCounters();
+            }
+          }
+        }
+      }, 1500);
+    })();
+  </script>
+
+</body>
+</html>

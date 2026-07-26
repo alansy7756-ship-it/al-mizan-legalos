@@ -1,0 +1,6 @@
+{
+  "python.languageServer": "Pylance",
+  "python.analysis.typeCheckingMode": "basic",
+  "dart.checkForSdkUpdates": true,
+  "editor.formatOnSave": true
+}

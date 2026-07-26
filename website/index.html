@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ميزان القانوني | منصة إدارة المكاتب القانونية في اليمن</title>
+  <meta name="description" content="منصة ميزان القانوني: نظم مكاتب المحاماة، أدر القضايا والموكلين والفواتير بكل سهولة. اشتراك يبدأ من 3,000 ريال يمني شهرياً — أول أسبوع مجاناً.">
+  <meta name="keywords" content="ميزان القانوني, برنامج محاماة, إدارة مكاتب المحاماة, قضايا, موكلين, فواتير, برنامج قانوني يمني, تنظيم العمل القانوني">
+  <meta name="author" content="ميزان القانوني">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mizan.ye/">
+  <meta property="og:title" content="ميزان القانوني — منصة إدارة المكاتب القانونية في اليمن">
+  <meta property="og:description" content="نظّم قضاياك، موكليك، فواتيرك ومهامك في منصة واحدة. أول أسبوع مجاناً، ثم 3,000 ريال شهرياً.">
+  <meta property="og:image" content="https://mizan.ye/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ar_YE">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ميزان القانوني — منصة إدارة المكاتب القانونية">
+  <meta name="twitter:description" content="نظّم مكاتب المحاماة في اليمن: قضايا، موكلين، فواتير، مهام، ذكاء اصطناعي. أول أسبوع مجاناً.">
+  <meta name="twitter:image" content="https://mizan.ye/og-image.jpg">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <!-- Facebook Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'XXXXXXXXXXXXXX');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXX&ev=PageView&noscript=1"
+  /></noscript>
+
+  <!-- Schema.org markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ميزان القانوني",
+    "operatingSystem": "Android, Windows, Web",
+    "applicationCategory": "BusinessApplication",
+    "description": "منصة إدارة متكاملة للمكاتب القانونية في اليمن",
+    "offers": {
+      "@type": "Offer",
+      "price": "3000",
+      "priceCurrency": "YER",
+      "description": "اشتراك شهري"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Tajawal', 'Cairo', sans-serif;
+      background: #f5f6fa;
+      color: #1a1a2e;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    /* ===== TOP BAR ===== */
+    .topbar {
+      background: #0d6e4b;
+      color: #fff;
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .topbar span { color: #ffd700; font-weight: 700; }
+
+    /* ===== HEADER ===== */
+    .header {
+      background: #0f1b33;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #d4af37;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .logo span { color: #fff; font-weight: 400; }
+    .nav-links { display: flex; gap: 1.5rem; align-items: center; }
+    .nav-links a {
+      color: #b0b8c8;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: #d4af37; }
+    .nav-cta {
+      background: #d4af37;
+      color: #0f1b33 !important;
+      padding: 8px 22px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .nav-cta:hover { background: #e0c04b; }
+    .mobile-menu-btn { display: none; font-size: 1.8rem; cursor: pointer; background: none; border: none; color: #fff; }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, #0f1b33 0%, #1a2f55 50%, #0d6e4b 100%);
+      color: #fff;
+      padding: 5rem 2rem 6rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%; left: -50%;
+      width: 200%; height: 200%;
+      background: radial-gradient(circle at 30% 70%, rgba(212,175,55,0.08) 0%, transparent 60%);
+      animation: heroGlow 8s ease-in-out infinite alternate;
+    }
+    @keyframes heroGlow {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(5%, -5%); }
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(212,175,55,0.15);
+      border: 1px solid rgba(212,175,55,0.3);
+      color: #d4af37;
+      padding: 6px 20px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      margin-bottom: 1.8rem;
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      margin-bottom: 0.8rem;
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1 .gold { color: #d4af37; }
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 0 auto 2.5rem;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-cta {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      background: #d4af37;
+      color: #0f1b33;
+      padding: 14px 36px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: all 0.3s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: #e0c04b; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(212,175,55,0.3); }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #d4af37;
+      color: #d4af37;
+    }
+    .btn-outline:hover { background: rgba(212,175,55,0.1); border-color: #e0c04b; }
+    .btn-green {
+      background: #0d6e4b;
+      color: #fff;
+    }
+    .btn-green:hover { background: #0f8a5c; box-shadow: 0 8px 25px rgba(13,110,75,0.3); }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 3.5rem;
+      margin-top: 3rem;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-stat { text-align: center; }
+    .hero-stat .num { font-size: 2.2rem; font-weight: 800; color: #d4af37; display: block; }
+    .hero-stat .label { font-size: 0.85rem; opacity: 0.7; }
+
+    /* ===== PAIN POINTS SECTION ===== */
+    .pain-section {
+      padding: 5rem 2rem;
+      background: #fff;
+    }
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .pain-card {
+      background: #f8f9fc;
+      border-radius: 16px;
+      padding: 2rem;
+      text-align: center;
+      border: 1px solid #eef0f5;
+      transition: all 0.3s;
+    }
+    .pain-card:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(0,0,0,0.06); }
+    .pain-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .pain-card h3 { color: #0f1b33; margin-bottom: 0.5rem; }
+    .pain-card p { color: #555; font-size: 0.95rem; }
+
+    /* ===== SOLUTION SECTION ===== */
+    .solution {
+      background: linear-gradient(135deg, #0f1b33 0%, #1a2f55 100%);
+      color: #fff;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .solution h2 { color: #d4af37; font-size: 2.2rem; margin-bottom: 1rem; }
+    .solution p { opacity: 0.9; max-width: 700px; margin: 0 auto 3rem; }
+    .solution-features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .s-feature {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 1.8rem;
+      text-align: center;
+      transition: all 0.3s;
+    }
+    .s-feature:hover { background: rgba(255,255,255,0.1); transform: translateY(-3px); }
+    .s-feature .icon { font-size: 2.2rem; margin-bottom: 0.8rem; }
+    .s-feature h4 { color: #d4af37; margin-bottom: 0.5rem; }
+    .s-feature p { font-size: 0.9rem; opacity: 0.8; }
+
+    /* ===== PRICING ===== */
+    .pricing {
+      padding: 5rem 2rem;
+      background: #fff;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      max-width: 900px;
+      margin: 2rem auto 0;
+    }
+    .pricing-card {
+      background: #f8f9fc;
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      border: 1px solid #eef0f5;
+      position: relative;
+      transition: all 0.3s;
+    }
+    .pricing-card.featured {
+      background: #0f1b33;
+      color: #fff;
+      border: 2px solid #d4af37;
+      transform: scale(1.03);
+    }
+    .pricing-card.featured .price { color: #d4af37; }
+    .pricing-card.featured .btn { background: #d4af37; color: #0f1b33; }
+    .pricing-card:hover { transform: translateY(-5px); box-shadow: 0 12px 35px rgba(0,0,0,0.08); }
+    .pricing-card.featured:hover { transform: scale(1.03) translateY(-5px); }
+    .popular-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #d4af37;
+      color: #0f1b33;
+      padding: 4px 18px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .pricing-card .price { font-size: 2.8rem; font-weight: 800; margin: 1rem 0; }
+    .pricing-card .price small { font-size: 1rem; font-weight: 400; opacity: 0.6; }
+    .pricing-card ul { list-style: none; text-align: right; margin: 1.5rem 0; }
+    .pricing-card ul li { padding: 0.5rem 0; border-bottom: 1px solid #eef0f5; }
+    .pricing-card ul li::before { content: "✓ "; color: #0d6e4b; font-weight: 700; }
+    .pricing-card.featured ul li::before { color: #d4af37; }
+    .pricing-card.featured ul li { border-color: rgba(255,255,255,0.1); }
+
+    /* ===== HOW IT WORKS ===== */
+    .how-it-works {
+      padding: 5rem 2rem;
+      background: #f5f6fa;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 2rem auto 0;
+    }
+    .step {
+      text-align: center;
+      position: relative;
+    }
+    .step-num {
+      width: 56px; height: 56px;
+      background: #d4af37;
+      color: #0f1b33;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin: 0 auto 1rem;
+    }
+    .step h4 { color: #0f1b33; margin-bottom: 0.5rem; }
+    .step p { color: #555; font-size: 0.9rem; }
+
+    /* ===== DOWNLOAD ===== */
+    .download {
+      padding: 5rem 2rem;
+      background: linear-gradient(135deg, #0f1b33 0%, #0d6e4b 100%);
+      text-align: center;
+      color: #fff;
+    }
+    .download h2 { font-size: 2.2rem; color: #d4af37; margin-bottom: 0.8rem; }
+    .download p { margin-bottom: 2rem; opacity: 0.9; }
+    .download-options {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .download-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 16px;
+      padding: 2rem 2.5rem;
+      text-align: center;
+      min-width: 180px;
+      transition: all 0.3s;
+    }
+    .download-card:hover { background: rgba(255,255,255,0.12); transform: translateY(-3px); }
+    .download-card .icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
+    .download-card h4 { color: #d4af37; margin-bottom: 0.3rem; }
+    .download-card p { font-size: 0.8rem; opacity: 0.6; margin-bottom: 1rem; }
+    .download-card .btn { font-size: 0.9rem; padding: 10px 24px; }
+    .trial-note {
+      margin-top: 2rem;
+      display: inline-block;
+      background: rgba(212,175,55,0.1);
+      border: 1px dashed rgba(212,175,55,0.4);
+      padding: 12px 28px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+    }
+    .trial-note strong { color: #d4af37; }
+
+    /* ===== FAQ ===== */
+    .faq {
+      padding: 5rem 2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      border-bottom: 1px solid #eef0f5;
+      padding: 1.2rem 0;
+    }
+    .faq-q {
+      font-weight: 700;
+      color: #0f1b33;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-a {
+      color: #555;
+      padding-top: 0.8rem;
+      display: none;
+    }
+    .faq-a.show { display: block; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #0a1225;
+      color: #777;
+      padding: 3rem 2rem 1.5rem;
+      text-align: center;
+    }
+    .footer a { color: #d4af37; text-decoration: none; }
+    .footer .social { margin-bottom: 1.5rem; }
+    .footer .social a {
+      display: inline-block;
+      margin: 0 10px;
+      font-size: 1.5rem;
+      opacity: 0.6;
+      transition: opacity 0.3s;
+    }
+    .footer .social a:hover { opacity: 1; }
+    .footer .links { margin-bottom: 1.5rem; }
+    .footer .links a { margin: 0 12px; font-size: 0.9rem; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .header { padding: 1rem; }
+      .nav-links { display: none; }
+      .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #0f1b33; padding: 1rem; }
+      .mobile-menu-btn { display: block; }
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .hero-stats { flex-wrap: wrap; gap: 1.5rem; }
+      .hero-stat .num { font-size: 1.6rem; }
+      .pricing-card.featured { transform: none; }
+      .pricing-card.featured:hover { transform: translateY(-5px); }
+    }
+
+    /* ===== FLOATING WHATSAPP ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      background: #25d366;
+      color: #fff;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 4px 15px rgba(37,211,102,0.4);
+      z-index: 1000;
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+    .whatsapp-float:hover { transform: scale(1.1); }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    🎉 أول أسبوع <span>مجاناً</span> — اشترك الآن واستلم كود التفعيل الذهبي فوراً!
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">⚖️ ميزان <span>القانوني</span></div>
+    <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <nav class="nav-links">
+      <a href="#features">المميزات</a>
+      <a href="#pricing">الباقات</a>
+      <a href="#download">تحميل</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a href="https://mizan.ye/app/" class="nav-cta">🌐 افتح المنصة</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">🇾🇪 أول منصة يمنية لإدارة المكاتب القانونية</div>
+    <h1>نظّم مكتبك القانوني<br>في <span class="gold">منصة واحدة</span></h1>
+    <p>ودّع الفوضى والملفات المبعثرة. ميزان القانوني يجمع قضاياك، موكليك، فواتيرك، مهامك ودردشتك في تطبيق واحد — على هاتفك أو كمبيترك.</p>
+    <div class="hero-cta">
+      <a href="#download" class="btn">📱 جرب مجاناً أسبوع</a>
+      <a href="https://mizan.ye/app/" class="btn btn-outline">🌐 ابدأ من المتصفح</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="num">٣,٠٠٠</span><span class="label">ريال يمني / شهرياً</span></div>
+      <div class="hero-stat"><span class="num">٧</span><span class="label">أيام تجربة مجانية</span></div>
+      <div class="hero-stat"><span class="num">+٥٠</span><span class="label">مكتباً يستخدمونها</span></div>
+    </div>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section class="pain-section" id="features">
+    <div style="text-align:center;margin-bottom:3rem;">
+      <h2 style="color:#0f1b33;font-size:2rem;">هل تعاني من هذه المشاكل؟</h2>
+      <p style="color:#666;">إذا كنت محامياً وتواجه أياً منها، فميزان هو الحل.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-icon">📋</div>
+        <h3>ملفات مبعثرة</h3>
+        <p>قضاياك في أوراق هنا، موكليك في دفتر هناك، الفواتير ضائعة بين الواتساب والورق. ميزان يجمع الكل في مكان واحد.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">⏰</div>
+        <h3>مواعيد ضائعة</h3>
+        <p>تنسى جلسة؟ يتأخر موكل؟ ميزان يرسل تذكيرات تلقائية لك وللموكلين قبل كل موعد.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">💰</div>
+        <h3>فواتير مهملة</h3>
+        <p>لا تدري من دفع ومن تأخر؟ ميزان يحسب لك المدفوع والمتبقي تلقائياً ويصنف الفواتير.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">👥</div>
+        <h3>تنسيق المتدربين</h3>
+        <p>متدربوك لا يعرفون مهامهم بدقة؟ ميزان يتيح لك توزيع المهام ومتابعة الإنجاز في الوقت الحقيقي.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🔐</div>
+        <h3>خصوصية البيانات</h3>
+        <p>تخاف من اطلاع أحد على قضايا موكليك؟ ميزان يعزل بيانات كل مكتب تماماً عن الآخر.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🤖</div>
+        <h3>تحتاج استشارة سريعة</h3>
+        <p>تريد نص قانوني بسرعة؟ مساعد ميزان الذكي يجيبك فوراً بالاستناد إلى القوانين اليمنية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="solution">
+    <h2>ميزان يحل كل هذا وأكثر</h2>
+    <p>منصة متكاملة صممت خصيصاً للمحامي اليمني — تجمع بين التكنولوجيا الحديثة وفهم عميق لطبيعة العمل القانوني في اليمن.</p>
+    <div class="solution-features">
+      <div class="s-feature">
+        <div class="icon">📂</div>
+        <h4>إدارة القضايا</h4>
+        <p>أضف القضايا، الجلسات، الخصوم والمستندات — كل شيء مربوط بموكلك تلقائياً.</p>
+      </div>
+      <div class="s-feature">
+        <div class="icon">👤</div>
+        <h4>بوابة الموكل</h4>
+        <p>موكليك يتابعون قضاياهم وفواتيرهم من هواتفهم — دون الاتصال بك كل يوم.</p>
+      </div>
+      <div class="s-feature">
+        <div class="icon">📝</div>
+        <h4>نظام مهام (Kanban)</h4>
+        <p>وزّع المهام على المتدربين واسحبها (Drag & Drop) بين الأعمدة لتحديث حالتها.</p>
+      </div>
+      <div class="s-feature">
+        <div class="icon">💬</div>
+        <h4>دردشة فورية</h4>
+        <p>تواصل مع متدربيك وموكليك عبر WebSocket — فوري، آمن، ومشفر.</p>
+      </div>
+      <div class="s-feature">
+        <div class="icon">💰</div>
+        <h4>فواتير ذكية</h4>
+        <p>أنشئ فواتير بالريال اليمني مع بنود تفصيلية — المدفوع والمتبقي يُحسب تلقائياً.</p>
+      </div>
+      <div class="s-feature">
+        <div class="icon">🤖</div>
+        <h4>مساعد ذكي</h4>
+        <p>اسأل الذكاء الاصطناعي عن أي نص قانوني — أو عن كيفية استخدام المنصة نفسها.</p>
+      </div>
+      <div class="s-feature">
+        <div class="icon">⚖️</div>
+        <h4>القوانين اليمنية</h4>
+        <p>مكتبة رقمية متكاملة للقوانين الثمانية الرئيسية — تصفح وابحث في أي مادة.</p>
+      </div>
+      <div class="s-feature">
+        <div class="icon">📊</div>
+        <h4>تقارير وإحصائيات</h4>
+        <p>لوحة تحكم تفاعلية تعرض إنجازك اليومي: القضايا النشطة — المهام — الفواتير.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how">
+    <h2 class="section-title" style="text-align:center;font-size:2rem;color:#0f1b33;">كيف تبدأ في ٣ خطوات؟</h2>
+    <p class="section-subtitle" style="text-align:center;color:#666;margin-bottom:1rem;">من أول زيارة إلى أول قضية في أقل من 5 دقائق</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>حمّل التطبيق</h4>
+        <p>من الموقع الرسمي — أندرويد أو ويندوز — أو استخدم المتصفح مباشرة (مجاناً).</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>سجّل حساباً</h4>
+        <p>ببريدك الإلكتروني — ادخل كود التفعيل الذهبي إن وجد — أو استخدم الحساب التجريبي.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>أضف أول قضية</h4>
+        <p>في أقل من دقيقة: اسم الموكل — رقم القضية — المحكمة. ومن هناك ينطلق مكتبك الرقمي.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <h2 style="text-align:center;font-size:2rem;color:#0f1b33;">باقات تناسب مكتبك</h2>
+    <p style="text-align:center;color:#666;margin-bottom:1rem;">اختر الباقة التي تناسب حجم عملك — كل الباقات تشمل أول أسبوع مجاناً</p>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>شهري</h3>
+        <div class="price">٣,٠٠٠ <small>ريال / شهر</small></div>
+        <ul>
+          <li>حتى 5 مستخدمين (محامٍ + متدربين)</li>
+          <li>حتى 50 موكلاً</li>
+          <li>قضايا غير محدودة</li>
+          <li>مساعد الذكاء الاصطناعي</li>
+          <li>الدردشة والإشعارات</li>
+          <li>بوابة الموكلين</li>
+        </ul>
+        <a href="#download" class="btn">جرب مجاناً</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="popular-badge">الأكثر طلباً</div>
+        <h3>سنوي</h3>
+        <div class="price">٢٠,٠٠٠ <small>ريال / سنة</small></div>
+        <ul>
+          <li>حتى 15 مستخدم</li>
+          <li>حتى 200 موكل</li>
+          <li>قضايا غير محدودة</li>
+          <li>مساعد الذكاء الاصطناعي</li>
+          <li>الدردشة والإشعارات</li>
+          <li>بوابة الموكلين</li>
+          <li><strong>توفير 33%</strong></li>
+        </ul>
+        <a href="#download" class="btn">جرب مجاناً</a>
+      </div>
+      <div class="pricing-card">
+        <h3>5 سنوات</h3>
+        <div class="price">١٠٠,٠٠٠ <small>ريال / 5 سنوات</small></div>
+        <ul>
+          <li>حتى 50 مستخدم</li>
+          <li>حتى 1,000 موكل</li>
+          <li>قضايا غير محدودة</li>
+          <li>مساعد الذكاء الاصطناعي</li>
+          <li>الدردشة والإشعارات</li>
+          <li>بوابة الموكلين</li>
+          <li><strong>توفير 44%</strong></li>
+        </ul>
+        <a href="#download" class="btn">جرب مجاناً</a>
+      </div>
+    </div>
+    <p style="text-align:center;color:#888;margin-top:2rem;font-size:0.9rem;">💰 جميع الأسعار بالريال اليمني — الدفع نقداً أو حوالة بنكية</p>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="pain-section" style="background:#f5f6fa;">
+    <h2 style="text-align:center;font-size:2rem;color:#0f1b33;margin-bottom:0.5rem;">ماذا يقول المحامون عن ميزان؟</h2>
+    <p style="text-align:center;color:#666;margin-bottom:2rem;">كلمات من زملائك الذين جربوا المنصة</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;max-width:1000px;margin:0 auto;">
+      <div class="pain-card" style="text-align:right;">
+        <p style="font-style:italic;">"صرت أقدر أتابع قضاياي من البيت ومن المكتب. الموكلين صاروا يشوفون فواتيرهم بأنفسهم — ما عاد في عذر 'ما وصلتني الفاتورة'."</p>
+        <p style="margin-top:0.8rem;font-weight:700;color:#0f1b33;">— المحامي عبدالله, صنعاء</p>
+      </div>
+      <div class="pain-card" style="text-align:right;">
+        <p style="font-style:italic;">"المتدربين عندي صاروا يعرفون مهامهم بالضبط. ما عاد في تضييع وقت في التوجيه اليومي — كل شيء في التطبيق."</p>
+        <p style="margin-top:0.8rem;font-weight:700;color:#0f1b33;">— المحامي محمد, تعز</p>
+      </div>
+      <div class="pain-card" style="text-align:right;">
+        <p style="font-style:italic;">"بـ 3000 ريال في الشهر؟ هذا أقل من فاتورة كبسة. الخدمة تستاهل أضعاف."</p>
+        <p style="margin-top:0.8rem;font-weight:700;color:#0f1b33;">— المحامي أحمد, الحديدة</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="download" id="download">
+    <h2>ابدأ الآن — أول أسبوع مجاناً</h2>
+    <p>اختر المنصة المناسبة لك. لا تحتاج بطاقة ائتمان. لا تحتاج تعقيدات.</p>
+    <div class="download-options">
+      <div class="download-card">
+        <div class="icon">📱</div>
+        <h4>Android</h4>
+        <p>APK مباشر • 55MB • Android 6.0+</p>
+        <a href="/downloads/mizan-legal-v1.0.apk" class="btn" download>تحميل APK</a>
+      </div>
+      <div class="download-card">
+        <div class="icon">🖥️</div>
+        <h4>Windows</h4>
+        <p>مثبت • Windows 10+ • 64-bit</p>
+        <a href="/downloads/الميزان_القانوني_Setup_v1.0.0.exe" class="btn" download>تحميل المثبت</a>
+      </div>
+      <div class="download-card">
+        <div class="icon">🌐</div>
+        <h4>المتصفح</h4>
+        <p>لا تثبيت • يعمل فوراً • أي جهاز</p>
+        <a href="https://mizan.ye/app/" class="btn btn-green">افتح المنصة</a>
+      </div>
+    </div>
+    <div class="trial-note">
+      🎁 <strong>عرض خاص:</strong> اشترك اليوم واحصل على كود ذهبي يفعّل لك <strong>أسبوعاً مجانياً</strong> بدون أي التزام.
+      <a href="https://wa.me/967777777777" style="color:#d4af37;font-weight:700;display:block;margin-top:8px;">💬 تواصل معنا على واتساب للحصول على الكود</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <h2 style="text-align:center;font-size:2rem;color:#0f1b33;margin-bottom:2rem;">أسئلة شائعة</h2>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">هل المنصة متاحة على iPhone؟ <span>⬇</span></div>
+      <div class="faq-a">قريباً جداً. حالياً المنصة متاحة على Android (APK)، Windows (مثبت)، وأي جهاز عبر المتصفح (mizan.ye/app).</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">كيف أحصل على كود التفعيل الذهبي؟ <span>⬇</span></div>
+      <div class="faq-a">بعد اشتراكك (شهري/سنوي/5 سنوات)، نرسل لك الكود عبر واتساب والبريد الإلكتروني. الكود مكون من 16 خانة، يُستخدم مرة واحدة فقط لتفعيل مكتبك.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">هل بياناتي آمنة؟ <span>⬇</span></div>
+      <div class="faq-a">نعم. النظام يعزل بيانات كل مكتب تماماً عن الآخر (Multi-Tenancy Enforced Isolation). حتى لو كان محاميان في نفس المبنى، لا يرى أي منهما قضايا الآخر. جميع كلمات المرور مشفرة، والاتصال عبر HTTPS.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">هل يمكن إضافة متدربين؟ <span>⬇</span></div>
+      <div class="faq-a">نعم. تضيف متدربين من لوحة التحكم بصلاحيات محدودة (قراءة القضايا الموكلة، إدارة المهام، الدردشة). يمكنك إلغاء تفعيل أي متدرب بكبسة زر.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">كيف يتابع الموكل قضيته؟ <span>⬇</span></div>
+      <div class="faq-a">نمنح الموكل حساباً خاصاً (رقم جوال + كلمة سر). يدخل إلى "بوابة الموكل" ويرى قضاياه، جلساته، فواتيره ومستنداته — دون أن يرى أي شيء من قضايا الموكلين الآخرين.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">هل أحتاج إلى خبرة تقنية؟ <span>⬇</span></div>
+      <div class="faq-a">لا إطلاقاً. الواجهة مصممة بأسلوب بسيط وواضح. لوحة التحكم تشبه أي تطبيق عصري. وإذا احتجت مساعدة، المساعد الذكي المدمج يشرح لك كل خطوة.</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="social">
+      <a href="#" title="فيسبوك">📘</a>
+      <a href="#" title="تويتر">🐦</a>
+      <a href="https://wa.me/967777777777" title="واتساب">💬</a>
+      <a href="#" title="تيليجرام">✈️</a>
+    </div>
+    <div class="links">
+      <a href="#features">المميزات</a>
+      <a href="#pricing">الباقات</a>
+      <a href="#download">تحميل</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a href="https://mizan.ye/app/">افتح المنصة</a>
+    </div>
+    <p style="margin-bottom:0.5rem;">📞 للاستفسارات والاشتراك: <a href="https://wa.me/967777777777">واتساب: +967 777 777 777</a></p>
+    <p>© 2026 <a href="#">ميزان القانوني</a> — جميع الحقوق محفوظة. 🇾🇪</p>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/967777777777" class="whatsapp-float" target="_blank" title="تواصل معنا">💬</a>
+
+  <script>
+    function toggleFaq(el) {
+      const answer = el.nextElementSibling;
+      answer.classList.toggle('show');
+      el.querySelector('span').textContent = answer.classList.contains('show') ? '⬆' : '⬇';
+    }
+    // Auto-open first FAQ
+    document.querySelector('.faq-item .faq-a').classList.add('show');
+    document.querySelector('.faq-item .faq-q span').textContent = '⬆';
+  </script>
+
+</body>
+</html>

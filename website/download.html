@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ميزان القانوني | حمّل التطبيق الآن</title>
+  <meta name="description" content="حمّل تطبيق ميزان القانوني — منصة إدارة المكاتب القانونية في اليمن. أندرويد وويندوز.">
+  <meta property="og:title" content="ميزان القانوني — حمّل التطبيق مجاناً">
+  <meta property="og:description" content="أول أسبوع مجاناً. نظّم قضاياك وموكليك وفواتيرك في منصة واحدة.">
+  <meta property="og:image" content="https://mizan.ye/og-image.jpg">
+  <meta property="og:url" content="https://mizan.ye/download/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Facebook Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'XXXXXXXXXXXXXX');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Tajawal', 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #0f1b33 0%, #1a2f55 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #d4af37;
+      margin-bottom: 0.5rem;
+    }
+    .logo span { color: #fff; font-weight: 400; }
+    .sub { opacity: 0.8; margin-bottom: 2rem; font-size: 1.1rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(212,175,55,0.15);
+      border: 1px solid rgba(212,175,55,0.3);
+      color: #d4af37;
+      padding: 6px 18px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      margin-bottom: 1.5rem;
+    }
+    .loading {
+      margin: 2rem 0;
+    }
+    .spinner {
+      width: 48px; height: 48px;
+      border: 4px solid rgba(255,255,255,0.1);
+      border-top: 4px solid #d4af37;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin: 0 auto 1rem;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .loading p { opacity: 0.6; font-size: 0.95rem; }
+    .btn {
+      display: inline-block;
+      background: #d4af37;
+      color: #0f1b33;
+      padding: 16px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+      margin: 0.5rem;
+      min-width: 200px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: #e0c04b; transform: translateY(-2px); }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #d4af37;
+      color: #d4af37;
+    }
+    .btn-outline:hover { background: rgba(212,175,55,0.1); }
+    .btn-green {
+      background: #0d6e4b;
+      color: #fff;
+    }
+    .btn-green:hover { background: #0f8a5c; }
+    .options { display: none; margin-top: 2rem; }
+    .options.show { display: block; }
+    .device-info {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+    }
+    .device-info strong { color: #d4af37; }
+    .manual-links {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .manual-links a {
+      display: inline-block;
+      color: #b0b8c8;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 0.9rem;
+      transition: color 0.3s;
+    }
+    .manual-links a:hover { color: #d4af37; }
+    .footer-note {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      opacity: 0.5;
+    }
+    .whatsapp-link {
+      display: inline-block;
+      margin-top: 1rem;
+      color: #25d366;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">⚖️ ميزان <span>القانوني</span></div>
+    <div class="badge">🎁 أول أسبوع مجاناً</div>
+    <h1 style="font-size:1.6rem;margin-bottom:0.5rem;">يتم تحضير التحميل...</h1>
+    <p class="sub">سيبدأ التحميل تلقائياً حسب جهازك</p>
+
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>جارٍ اكتشاف جهازك...</p>
+    </div>
+
+    <div class="options" id="options">
+      <div class="device-info" id="deviceInfo">
+        تم اكتشاف جهازك: <strong id="deviceName">...</strong>
+      </div>
+      <a href="#" class="btn" id="downloadBtn">📥 تحميل التطبيق</a>
+      <a href="https://mizan.ye/app/" class="btn btn-green">🌐 فتح المتصفح</a>
+      <div class="manual-links">
+        <a href="/downloads/mizan-legal-v1.0.apk">📱 APK أندرويد</a>
+        <a href="/downloads/الميزان_القانوني_Setup_v1.0.0.exe">🖥️ ويندوز</a>
+      </div>
+    </div>
+
+    <a href="https://wa.me/967777777777" class="whatsapp-link">💬 تواصل معنا على واتساب للحصول على كود التفعيل</a>
+    <p class="footer-note">ميزان القانوني © 2026 — منصة إدارة المكاتب القانونية في اليمن</p>
+  </div>
+
+  <script>
+    function detectDevice() {
+      const ua = navigator.userAgent;
+      const isAndroid = /android/i.test(ua);
+      const isWindows = /windows|win64|win32/i.test(ua);
+      const isIOS = /iphone|ipad|ipod/i.test(ua);
+      const isMac = /macintosh|mac os x/i.test(ua);
+
+      if (isAndroid) return { type: 'android', name: 'Android' };
+      if (isIOS) return { type: 'ios', name: 'iPhone / iPad' };
+      if (isWindows) return { type: 'windows', name: 'Windows' };
+      if (isMac) return { type: 'mac', name: 'Mac' };
+      return { type: 'other', name: 'غير معروف' };
+    }
+
+    function startDownload(detection) {
+      const loading = document.getElementById('loading');
+      const options = document.getElementById('options');
+      const deviceName = document.getElementById('deviceName');
+      const downloadBtn = document.getElementById('downloadBtn');
+
+      deviceName.textContent = detection.name;
+      loading.style.display = 'none';
+      options.classList.add('show');
+
+      const apkUrl = '/downloads/mizan-legal-v1.0.apk';
+      const windowsUrl = '/downloads/الميزان_القانوني_Setup_v1.0.0.exe';
+      const webUrl = 'https://mizan.ye/app/';
+
+      if (detection.type === 'android') {
+        downloadBtn.textContent = '📥 تحميل تطبيق Android';
+        downloadBtn.href = apkUrl;
+        downloadBtn.setAttribute('download', '');
+        // Auto-download after 1 second
+        setTimeout(() => { window.location.href = apkUrl; }, 1000);
+      } else if (detection.type === 'windows') {
+        downloadBtn.textContent = '🖥️ تحميل نسخة Windows';
+        downloadBtn.href = windowsUrl;
+        downloadBtn.setAttribute('download', '');
+        setTimeout(() => { window.location.href = windowsUrl; }, 1000);
+      } else if (detection.type === 'ios') {
+        downloadBtn.textContent = '🌐 افتح المتصفح (iOS قريباً)';
+        downloadBtn.href = webUrl;
+        downloadBtn.className = 'btn btn-green';
+      } else if (detection.type === 'mac') {
+        downloadBtn.textContent = '🌐 افتح المتصفح';
+        downloadBtn.href = webUrl;
+        downloadBtn.className = 'btn btn-green';
+      } else {
+        downloadBtn.textContent = '🌐 افتح المتصفح';
+        downloadBtn.href = webUrl;
+        downloadBtn.className = 'btn btn-green';
+      }
+
+      // Track download click
+      downloadBtn.addEventListener('click', function() {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Download', { device: detection.type });
+        }
+      });
+
+      // Track all manual clicks
+      document.querySelectorAll('.manual-links a').forEach(function(el) {
+        el.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('track', 'Download', { device: this.textContent.trim() });
+          }
+        });
+      });
+    }
+
+    // Detect and show result
+    const detection = detectDevice();
+    setTimeout(function() { startDownload(detection); }, 1500);
+  </script>
+</body>
+</html>

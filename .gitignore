@@ -1,0 +1,40 @@
+# Python / Django
+backend/__pycache__/
+backend/*.pyc
+backend/db.sqlite3
+backend/.env
+backend/media/
+*.db
+
+# Flutter / Dart
+yemen_legal_platform/.dart_tool/
+yemen_legal_platform/.flutter-plugins
+yemen_legal_platform/.flutter-plugins-dependencies
+yemen_legal_platform/build/
+yemen_legal_platform/build_web/
+yemen_legal_platform/.packages
+yemen_legal_platform/pubspec.lock
+yemen_legal_platform/ios/
+yemen_legal_platform/android/app/build/
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# App Binaries
+website/downloads/
+website/app/
+*.apk
+*.exe
+*.msi
+*.zip
+
+# Unneeded local directories
+YEMEN-LEGAL-INTELLIGENCE1/
+النسخ القديمة للاصدارات/
+اخر تحديثات التطبيق/
+قضايا المكتب التجريبي/
+
+# Operating System
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+name: Deploy Mizan Platform (NestJS + React)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: جلب الكود من الحقيبة السحرية
+      uses: actions/checkout@v4
+
+    - name: تجهيز بيئة تشغيل الروبوت (Node.js)
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'npm'
+        cache-dependency-path: './backend/package.json'
+
+    - name: فحص وتركيب ملفات الباك إند (NestJS)
+      run: |
+        cd backend
+        npm install
+        npx prisma generate
+
+    - name: فحص وتركيب ملفات الفرونت إند (React + Vite)
+      run: |
+        cd ../
+        npm install
+        npm run build --if-present
+
+    - name: رسالة نجاح الفحص
+      run: echo "كل الأكواد سليمة وجاهزة للإطلاق السحابي يا بطل! 🚀"

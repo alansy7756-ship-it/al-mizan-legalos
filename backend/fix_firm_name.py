@@ -1,0 +1,12 @@
+import sqlite3
+conn = sqlite3.connect('db.sqlite3')
+c = conn.cursor()
+c.execute("UPDATE firms_firm SET name=? WHERE id=?", ('مكتب المحامي نزار الإنسي', 25))
+c.execute("UPDATE accounts_user SET first_name=?, last_name=? WHERE id=?", ('نزار', 'الإنسي', 2))
+conn.commit()
+c.execute("SELECT id, name FROM firms_firm WHERE id=25")
+print('Firm:', c.fetchone())
+c.execute("SELECT id, username, first_name, last_name, email FROM accounts_user WHERE id=2")
+print('User:', c.fetchone())
+conn.close()
+print('Done')

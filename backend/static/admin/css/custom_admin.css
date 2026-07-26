@@ -1,0 +1,270 @@
+:root {
+    --mizan-navy: #1A2A4A;
+    --mizan-navy-dark: #0D1B3E;
+    --mizan-navy-darker: #0A1428;
+    --mizan-gold: #D4AF37;
+    --mizan-gold-light: #E5B83C;
+    --mizan-gold-dark: #C5A028;
+    --mizan-white: #FFFFFF;
+    --mizan-gray: #F0F2F5;
+}
+
+body {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    background: var(--mizan-gray);
+}
+
+#header {
+    background: linear-gradient(135deg, var(--mizan-navy-dark), var(--mizan-navy));
+    color: var(--mizan-white);
+    padding: 16px 24px;
+    border-bottom: 2px solid var(--mizan-gold);
+}
+
+#header a:link, #header a:visited {
+    color: var(--mizan-gold);
+    font-weight: 600;
+}
+
+#header a:hover {
+    color: var(--mizan-gold-light);
+}
+
+#branding h1 {
+    color: var(--mizan-white);
+    font-weight: 700;
+}
+
+#branding h1 a {
+    color: var(--mizan-white) !important;
+    font-size: 1.3rem;
+}
+
+#user-tools a {
+    color: var(--mizan-gold) !important;
+    border: 1px solid transparent;
+    padding: 4px 12px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+#user-tools a:hover {
+    border-color: var(--mizan-gold);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.module h2, .module caption {
+    background: linear-gradient(135deg, var(--mizan-navy), var(--mizan-navy-dark));
+    color: var(--mizan-gold);
+    font-weight: 700;
+    padding: 10px 14px;
+    border-radius: 8px 8px 0 0;
+}
+
+.module {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+div.breadcrumbs {
+    background: var(--mizan-navy-darker);
+    color: var(--mizan-white);
+    padding: 10px 24px;
+    border-bottom: 1px solid var(--mizan-gold);
+}
+
+div.breadcrumbs a {
+    color: var(--mizan-gold) !important;
+}
+
+.button, input[type=submit], input[type=button], .submit-row input, a.button {
+    background: linear-gradient(135deg, var(--mizan-gold), var(--mizan-gold-dark));
+    color: var(--mizan-navy-dark) !important;
+    font-weight: 700;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.button:hover, input[type=submit]:hover, input[type=button]:hover {
+    background: linear-gradient(135deg, var(--mizan-gold-light), var(--mizan-gold));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.button.default, input[type=submit].default, .submit-row input.default {
+    background: linear-gradient(135deg, var(--mizan-gold), var(--mizan-gold-dark));
+}
+
+.delete-confirmation input[type=submit].button-danger {
+    background: linear-gradient(135deg, #dc3545, #b71c1c);
+    color: white !important;
+}
+
+#changelist .actions {
+    background: var(--mizan-gray);
+    border-radius: 8px;
+}
+
+#changelist .actions select {
+    border: 1px solid var(--mizan-navy);
+    border-radius: 4px;
+}
+
+#changelist .toplinks a {
+    color: var(--mizan-navy);
+}
+
+.selector-chosen h2 {
+    background: linear-gradient(135deg, var(--mizan-navy), var(--mizan-navy-dark)) !important;
+    color: var(--mizan-gold) !important;
+}
+
+.login #header {
+    border-bottom: 3px solid var(--mizan-gold);
+}
+
+.login .submit-row {
+    padding: 12px 0;
+}
+
+#content h1 {
+    color: var(--mizan-navy);
+    font-weight: 700;
+    border-bottom: 2px solid var(--mizan-gold);
+    padding-bottom: 10px;
+}
+
+.object-tools a {
+    background: linear-gradient(135deg, var(--mizan-gold), var(--mizan-gold-dark));
+    color: var(--mizan-navy-dark) !important;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 6px 16px;
+}
+
+.object-tools a:hover {
+    background: linear-gradient(135deg, var(--mizan-gold-light), var(--mizan-gold));
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.field- name a, td a {
+    color: var(--mizan-navy);
+    font-weight: 600;
+}
+
+.field- name a:hover {
+    color: var(--mizan-gold-dark);
+}
+
+tr.selected td {
+    background: rgba(212, 175, 55, 0.08);
+}
+
+#changelist-filter h2 {
+    background: linear-gradient(135deg, var(--mizan-navy), var(--mizan-navy-dark));
+    color: var(--mizan-gold);
+}
+
+#changelist-filter a {
+    color: var(--mizan-navy);
+}
+
+#changelist-filter li.selected a {
+    color: var(--mizan-gold-dark);
+    font-weight: 700;
+}
+
+.paginator a {
+    color: var(--mizan-navy);
+    font-weight: 600;
+}
+
+.paginator a:hover {
+    color: var(--mizan-gold-dark);
+}
+
+.paginator .this-page {
+    background: var(--mizan-navy);
+    color: var(--mizan-gold);
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.calendar td.selected a {
+    background: var(--mizan-navy);
+    color: var(--mizan-gold);
+}
+
+.datetimeshortcuts a {
+    color: var(--mizan-navy);
+}
+
+.aligned label {
+    color: var(--mizan-navy);
+    font-weight: 600;
+}
+
+form .required label, .required label {
+    color: var(--mizan-navy);
+}
+
+.field-box label {
+    color: var(--mizan-navy);
+}
+
+.errornote {
+    background: linear-gradient(135deg, #dc3545, #b71c1c);
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.messagelist li.success {
+    background: linear-gradient(135deg, #1b5e20, #4caf50);
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.messagelist li.error {
+    background: linear-gradient(135deg, #b71c1c, #ef5350);
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.messagelist li.warning {
+    background: linear-gradient(135deg, #e65100, #ff9800);
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+#content-related {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+#content-related h2 {
+    color: var(--mizan-navy);
+    font-weight: 700;
+}
+
+.dashboard #content {
+    width: 100%;
+}
+
+.dashboard .module table th {
+    color: var(--mizan-navy);
+    font-weight: 700;
+}
+
+.dashboard .module table td a {
+    color: var(--mizan-navy);
+    font-weight: 600;
+}

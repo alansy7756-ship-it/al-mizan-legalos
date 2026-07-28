@@ -43,7 +43,7 @@ class PlanListTest(TestCase):
         )
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.data["name"], "الباقة الشهرية")
-        self.assertEqual(response.data["price_yer"], 3000)
+        self.assertEqual(float(response.data["price_yer"]), 3000.0)
 
 
 class PaymentCodeGenerationTest(TestCase):

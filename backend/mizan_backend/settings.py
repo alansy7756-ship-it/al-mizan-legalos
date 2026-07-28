@@ -31,7 +31,7 @@ if not DEBUG:
     SECURE_BROWSER_XSS_FILTER = True
     CORS_ALLOW_ALL_ORIGINS = False
 
-ALLOWED_HOSTS = env('DJANGO_ALLOWED_HOSTS', default='*,localhost,127.0.0.1,.onrender.com,.railway.app').split(',')
+ALLOWED_HOSTS = env('DJANGO_ALLOWED_HOSTS', default='*,localhost,127.0.0.1,testserver,.onrender.com,.railway.app').split(',')
 APPEND_SLASH = True
 
 INSTALLED_APPS = [

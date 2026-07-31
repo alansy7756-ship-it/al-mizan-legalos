@@ -1,0 +1,35 @@
+# ==============================================================================
+# Mizan Legal Platform - Koyeb Deployment Configuration
+# ==============================================================================
+version: v1
+
+services:
+  - name: mizan-legal-backend
+    type: web
+    region: fra  # Frankfurt (default free tier region)
+    git:
+      repository: https://github.com/alansy7756-ship-it/mizan-legal-platform.git
+      branch: main
+      workdir: .
+    docker:
+      dockerfile: Dockerfile
+    instance_type: free
+    ports:
+      - port: 8000
+        protocol: http
+    routes:
+      - path: /
+        port: 8000
+    env:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: DEBUG
+        value: "False"
+      - key: DJANGO_ENV
+        value: "production"
+      - key: DJANGO_ALLOWED_HOSTS
+        value: ".koyeb.app,localhost,127.0.0.1"
+      - key: SECRET_KEY
+        secret: mizan-django-production-secret-key-change-in-koyeb-dashboard
+      - key: DATABASE_URL
+        secret: mizan-database-url
